@@ -1,5 +1,5 @@
 module github.com/takanoriyanagitani/go-zstd-cat
 
-go 1.24
+go 1.25
 
-require github.com/klauspost/compress v1.18.7
+require github.com/klauspost/compress v1.20.2
